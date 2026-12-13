@@ -1,0 +1,32 @@
+# Cloudflare Pages redirects: old helicus.com (WordPress) URLs -> new pages.
+# Pages are served without ".html" (Cloudflare "pretty URLs"), e.g. /drone-transport
+/drone-transport/          /drone-transport          301
+/integrated-logistics/     /integrated-logistics     301
+/authorisations/           /authorisations           301
+/operator-tools/           /operator-tools           301
+/about-us/                 /about-us                 301
+/news/                     /news                     301
+/faq/                      /faq                      301
+/contact/                  /contact                  301
+/privacy-notice/           /privacy-notice           301
+/first-medical-transport-by-passenger-drone-in-eu/  /news  301
+/first-medical-transport-by-passenger-drone-in-eu   /news  301
+
+# New page
+/dcp                       /drone-cargo-port         301
+/drone-cargo-port/         /drone-cargo-port         301
+
+# WordPress leftovers
+/home/                     /                         301
+/shop/*                    /                         301
+/cart/*                    /                         301
+/feed/*                    /news                     301
+/category/*                /news                     301
+/tag/*                     /news                     301
+/author/*                  /about-us                 301
+/wp-admin/*                /                         301
+/wp-login.php              /                         301
+
+# Repository files that should not be browsed
+/README.md                 /                         301
+/tools/*                   /                         301

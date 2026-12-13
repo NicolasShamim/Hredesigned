@@ -253,8 +253,6 @@ ul[role="list"], ol[role="list"] { list-style: none; padding: 0; }
 .nav-link:hover::after, .nav-link[aria-current="page"]::after { transform: scaleX(1); transform-origin: left; }
 .nav-link .chev { width: .7rem; height: .7rem; transition: transform .4s var(--ease); }
 .nav-link[aria-expanded="true"] .chev { transform: rotate(180deg); }
-.nav-dcp { display: inline-flex; align-items: center; gap: .5rem; }
-.nav-dcp .dot { width: 6px; height: 6px; border-radius: 50%; background: var(--cyan); box-shadow: 0 0 0 4px var(--cyan-soft); }
 
 /* Mega panel */
 .nav-item { position: relative; }

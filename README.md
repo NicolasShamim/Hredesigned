@@ -3,7 +3,7 @@
 A complete, static redesign of [helicus.com](https://helicus.com), centred on the Helicus **Drone Cargo Port (DCP)** and Helicus containers.
 Plain HTML, CSS and vanilla JavaScript. No framework, no build step, no runtime dependencies beyond Google Fonts.
 
-**Live:** https://nicolasshamim.github.io/Helicus/
+**Preview:** https://nicolasshamim.github.io/Hredesigned/ · **Production (planned):** https://helicus.com on Cloudflare Pages
 
 ## Pages
 
@@ -33,6 +33,9 @@ Plain HTML, CSS and vanilla JavaScript. No framework, no build step, no runtime 
 │   ├── images/              optimised images (see below)
 │   │   └── sources.txt      image manifest: local path | helicus.com source | max width
 │   └── fonts/               (fonts are loaded from Google Fonts: Manrope + Inter)
+├── _redirects, _headers     Cloudflare Pages config
+├── sitemap.xml, robots.txt
+├── docs/cloudflare-setup.md step-by-step move to Cloudflare
 ├── tools/fetch-images.sh    downloads + optimises the images in sources.txt
 └── .github/workflows/publish.yml
 ```
@@ -50,8 +53,9 @@ To fetch images locally: `bash tools/fetch-images.sh` (needs `curl`, optionally 
 
 ## Publishing
 
-The workflow mirrors `main` to the `gh-pages` branch. GitHub Pages serves that branch
-(Settings → Pages → Source: *Deploy from a branch* → `gh-pages` / `root`).
+- **GitHub Pages (preview):** the workflow mirrors `main` to the `gh-pages` branch, which GitHub Pages serves.
+- **Cloudflare Pages (helicus.com):** see [docs/cloudflare-setup.md](docs/cloudflare-setup.md). The repo already contains
+  `_redirects` (old WordPress URLs → new pages), `_headers`, `sitemap.xml` and `robots.txt` for it.
 
 ## Design notes
 
