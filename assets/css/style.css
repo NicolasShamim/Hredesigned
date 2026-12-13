@@ -329,6 +329,20 @@ body.menu-open { overflow: hidden; }
   font-size: var(--fs-sm); color: var(--steel);
 }
 .hero-meta strong { display: block; color: var(--white); font-family: var(--font-display); font-weight: 400; font-size: var(--fs-md); letter-spacing: -.01em; margin-bottom: .15rem; }
+/* Home hero: overview of the four services */
+.hero-services { padding-top: 0; border-top: 0; gap: 0; margin-top: clamp(2rem, 1rem + 3vh, 3.5rem); }
+.hero h1.d-4xl { font-size: clamp(3rem, 1.4rem + 4.6vw, 6.25rem); }
+.hero .hero-inner { padding-top: calc(var(--nav-h) + 2.5rem); padding-bottom: clamp(2rem, 1.5rem + 2vw, 3.5rem); }
+.hero .hero-sub { margin-top: var(--s-5); }
+.hero .hero-actions { margin-top: var(--s-6); }
+.hero-services a { display: block; padding: 1.4rem 1.25rem 0 0; border-top: 1px solid var(--line-dark); position: relative; transition: color .3s; }
+.hero-services a::before { content: ""; position: absolute; left: 0; right: 0; top: -1px; height: 1px; background: var(--cyan); transform: scaleX(0); transform-origin: left; transition: transform .6s var(--ease-out); }
+.hero-services a:hover::before, .hero-services a:focus-visible::before { transform: scaleX(1); }
+.hero-services .hs-k { display: block; font-size: .68rem; letter-spacing: .14em; text-transform: uppercase; color: var(--cyan); margin-bottom: .6rem; }
+.hero-services strong { display: block; }
+.hero-services strong .arrow { display: inline-block; vertical-align: -.1em; margin-left: .35rem; }
+.hero-services strong .arrow { width: .9rem; height: .9rem; opacity: .6; transition: transform .45s var(--ease-out), opacity .3s; }
+.hero-services a:hover strong .arrow { transform: translateX(4px); opacity: 1; }
 .scroll-cue { position: absolute; right: var(--gutter); bottom: clamp(2.5rem, 2rem + 4vw, 5.5rem); display: flex; align-items: center; gap: .75rem; font-size: var(--fs-xs); letter-spacing: .16em; text-transform: uppercase; color: var(--steel); writing-mode: vertical-rl; }
 .scroll-cue::after { content: ""; width: 1px; height: 56px; background: linear-gradient(var(--white), transparent); animation: cue 2.4s var(--ease) infinite; }
 @keyframes cue { 0% { transform: scaleY(0); transform-origin: top; } 50% { transform: scaleY(1); transform-origin: top; } 51% { transform-origin: bottom; } 100% { transform: scaleY(0); transform-origin: bottom; } }
