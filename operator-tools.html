@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Operator tools: the C2C Command &amp; Control Center — Helicus</title>
+  <meta name="description" content="The Helicus C2C lets operators plan, manage and monitor BVLOS drone fleets: airspace awareness, air clearance and ground clearance in one system.">
+  <meta name="theme-color" content="#0a0e1a">
+  <link rel="canonical" href="https://nicolasshamim.github.io/Helicus/operator-tools.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Helicus">
+  <meta property="og:title" content="Operator tools: the C2C Command &amp; Control Center — Helicus">
+  <meta property="og:description" content="The Helicus C2C lets operators plan, manage and monitor BVLOS drone fleets: airspace awareness, air clearance and ground clearance in one system.">
+  <meta property="og:image" content="https://nicolasshamim.github.io/Helicus/assets/images/dcp-field.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23202c5d'/%3E%3Ccircle cx='32' cy='32' r='9' fill='%231bb0ce'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Manrope:wght@200;300;400;500&amp;display=swap">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/main.js" defer></script>
+</head>
+<body data-hero data-dark-nav>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="container nav">
+    <a class="brand" href="index.html" aria-label="Helicus — home"><img src="assets/images/helicus-logo.png" width="578" height="150" alt="Helicus" fetchpriority="high" decoding="async" data-fallback="https://helicus.com/wp-content/uploads/2021/08/cropped-helicus-logo-website-short@2x-e1637319425398-1.png"></a>
+    <nav aria-label="Primary">
+      <ul class="nav-list">
+        <li class="nav-item"><a class="nav-link nav-dcp" href="drone-cargo-port.html"><span class="dot" aria-hidden="true"></span>DCP</a></li>
+        <li class="nav-item has-sub">
+          <a class="nav-link" href="drone-transport.html" aria-expanded="false" aria-haspopup="true" aria-current="page">Solutions <svg class="chev" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M2.5 4.5L6 8l3.5-3.5"/></svg></a>
+          <div class="mega"><div><h3>For end-users</h3><a href="drone-transport.html"><img src="assets/images/drone-payload.jpg" width="2400" height="1271" alt="" loading="lazy" decoding="async" data-fallback="https://helicus.com/wp-content/uploads/2026/04/DSC_9716-scaled.jpg"><div><strong>Drone transport</strong><span>Healthcare, maritime and custom routes</span></div></a><a href="integrated-logistics.html"><img src="assets/images/payload-single.png" width="1536" height="1024" alt="" loading="lazy" decoding="async" data-fallback="https://helicus.com/wp-content/uploads/2026/04/image-3-1536x1024.png"><div><strong>Integrated logistics</strong><span>DCP, adapted payloads, pneumatic tube</span></div></a></div><div><h3>For operators</h3><a href="authorisations.html"><img src="assets/images/dcp-hospital.jpg" width="938" height="589" alt="" loading="lazy" decoding="async" data-fallback="https://helicus.com/wp-content/uploads/2024/12/Helicus-LUC-flighgt-Operations-at-Hospital.png"><div><strong>Authorisations</strong><span>Fly under the Helicus LUC framework</span></div></a><a href="operator-tools.html" aria-current="page"><img src="assets/images/c2c-operator.jpg" width="2000" height="1335" alt="" loading="lazy" decoding="async" data-fallback="https://helicus.com/wp-content/uploads/2026/04/DSC_0837-scaled.jpg"><div><strong>Operator tools</strong><span>The C2C Command & Control Center</span></div></a></div></div>
+        </li>
+        <li class="nav-item"><a class="nav-link" href="about-us.html">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="news.html">News</a></li>
+        <li class="nav-item"><a class="nav-link" href="faq.html">FAQ</a></li>
+      </ul>
+    </nav>
+    <div class="nav-cta"><a class="btn btn-sm" href="contact.html">Contact <svg class="arrow" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M3 10h13M11 5l5 5-5 5"/></svg></a></div>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu"><span></span><span></span></button>
+  </div>
+</header>
+<div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+  <nav aria-label="Mobile"><ol><li><a class="mm-link" href="index.html" style="--i:1">Home<small>00</small></a></li><li><a class="mm-link" href="drone-cargo-port.html" style="--i:2">Drone Cargo Port<small>DCP</small></a></li><li class="mm-group">For end-users</li><li><a class="mm-link" href="drone-transport.html" style="--i:3">Drone transport<small>01</small></a></li><li><a class="mm-link" href="integrated-logistics.html" style="--i:4">Integrated logistics<small>02</small></a></li><li class="mm-group">For operators</li><li><a class="mm-link" href="authorisations.html" style="--i:5">Authorisations<small>03</small></a></li><li><a class="mm-link" href="operator-tools.html" style="--i:6" aria-current="page">Operator tools<small>04</small></a></li><li class="mm-group">Company</li><li><a class="mm-link" href="about-us.html" style="--i:7">About us<small></small></a></li><li><a class="mm-link" href="news.html" style="--i:8">News<small></small></a></li><li><a class="mm-link" href="faq.html" style="--i:9">FAQ<small></small></a></li><li><a class="mm-link" href="contact.html" style="--i:10">Contact<small></small></a></li></ol></nav>
+  <div class="mm-foot">
+    <a href="mailto:info@helicus.com">info@helicus.com</a>
+    <a href="tel:+32485685222">+32 485 685 222</a>
+    <span>The Beacon, Sint-Pietersvliet 7, 2000 Antwerpen</span>
+  </div>
+</div>
+<main id="main">
+
+<section class="page-hero on-dark" aria-labelledby="ot-h1" style="padding-bottom:0;overflow:hidden">
+  <div class="container">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span>/</span><span>Solutions</span><span>/</span><span aria-current="page">Operator tools</span></nav>
+    <div class="page-hero-grid">
+      <div class="ph-title"><span class="eyebrow" data-reveal><span class="idx">04</span> Operator tools · C2C</span><h1 id="ot-h1" class="d-3xl" style="margin-top:1.5rem" data-lines>Command &amp; Control<br>Center, built<br>for operators.</h1></div>
+      <div class="ph-aside"><p class="muted-dark" data-reveal style="--delay:.3s">The Helicus C2C enhances the operational efficiency and safety of BVLOS drone operations, combining real-time safety monitoring with compliance to aviation regulations.</p></div>
+    </div>
+    <div style="margin-top:clamp(3rem,2rem + 5vw,6rem);max-width:1180px;margin-inline:auto" data-reveal="fade">
+      <div class="device"><div class="screen"><img src="assets/images/c2c-mockup.jpg" width="1536" height="835" alt="The Helicus C2C interface shown on a control room display" fetchpriority="high" decoding="async" data-fallback="https://helicus.com/wp-content/uploads/2026/05/C2C-mockup-Living-Tomorrow-1536x835.png"></div></div>
+      <div class="device-stand" aria-hidden="true"></div>
+    </div>
+  </div>
+  <div style="height:var(--section)"></div>
+</section>
+
+<section class="section" aria-labelledby="ot-platform">
+  <div class="container split">
+    <div class="split-media"><div class="media ar-4x3" data-reveal="mask"><img src="assets/images/c2c-operator.jpg" width="2000" height="1335" alt="Helicus operator planning a flight on the C2C" loading="lazy" decoding="async" data-fallback="https://helicus.com/wp-content/uploads/2026/04/DSC_0837-scaled.jpg"></div></div>
+    <div class="split-text stack stack-lg">
+      <span class="eyebrow" data-reveal>The platform</span>
+      <h2 id="ot-platform" class="d-2xl" data-reveal>One normalised system. Every mission.</h2>
+      <div class="prose" data-reveal><p>The C2C enables operators to simultaneously plan, manage and monitor a complete drone fleet with a high degree of coordination and precision.</p><p>A robust, user-friendly interface ensures seamless integration with various drone systems, while prioritising real-time safety monitoring and compliance with aviation regulations.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section on-paper" aria-labelledby="ot-comp">
+  <div class="container">
+    <div class="section-head">
+      <div class="label"><span class="eyebrow" data-reveal>The components</span></div>
+      <div class="title"><h2 id="ot-comp" class="d-3xl" data-lines>What's inside<br>the C2C?</h2></div>
+    </div>
+    <div class="tiles">
+      <a class="tile" href="#awareness" data-reveal><span class="n">01</span><h3>Awareness</h3><p>Combining and labelling a range of traffic sources in a comprehensive visual dashboard to create a full airspace picture.</p><span class="link-arrow">See &amp; be seen <svg class="arrow" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M3 10h13M11 5l5 5-5 5"/></svg></span></a>
+      <a class="tile" href="#air" data-reveal style="--delay:.08s"><span class="n">02</span><h3>Air clearance</h3><p>Safe and compliant flights through automated communication with USSPs and ATM.</p><span class="link-arrow">Green light to fly <svg class="arrow" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M3 10h13M11 5l5 5-5 5"/></svg></span></a>
+      <a class="tile" href="#ground" data-reveal style="--delay:.16s"><span class="n">03</span><h3>Ground clearance</h3><p>Scheduling and management of landing locations, vertiports and Drone Cargo Ports, ensuring ground safety.</p><span class="link-arrow">Full ground control <svg class="arrow" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M3 10h13M11 5l5 5-5 5"/></svg></span></a>
+    </div>
+  </div>
+</section>
+
+<section class="section on-dark" id="awareness" aria-labelledby="ot-aw">
+  <div class="container split">
+    <div class="split-text stack stack-lg" style="grid-column:1 / span 5">
+      <div class="chapter-mark"><span class="big-n" aria-hidden="true">01</span><span class="eyebrow">Awareness</span></div>
+      <h2 id="ot-aw" class="d-2xl" data-reveal>See &amp; be seen. The full airspace picture.</h2>
+      <div class="prose" data-reveal><p>By combining collaborative data streams with non-collaborative, sensor-based detection, the system captures the full picture of airspace activity. A fusion algorithm consolidates these inputs into a single, coherent traffic overview, filtering noise and resolving conflicts in real time.</p></div>
+      <div class="pipeline" data-reveal><span class="p-node">Traffic data</span><span class="p-arrow" aria-hidden="true"></span><span class="p-node hl">Track fusion</span><span class="p-arrow" aria-hidden="true"></span><span class="p-node">Detect</span><span class="p-arrow" aria-hidden="true"></span><span class="p-node">Avoid</span></div><div class="pipeline-aux"><span>On-board sensors</span><span>AI classification</span></div>
+    </div>
+    <div class="split-media" style="grid-column:7 / -1"><div class="device" data-reveal><div class="screen"><img src="assets/images/c2c-screens.jpg" width="1536" height="979" alt="C2C multi-screen airspace awareness dashboards" loading="lazy" decoding="async" data-fallback="https://helicus.com/wp-content/uploads/2026/01/Picture7-scaled-e1776418404371-1536x979.png"></div></div></div>
+  </div>
+</section>
+
+<section class="section on-dark" id="air" aria-labelledby="ot-air" style="padding-top:0">
+  <div class="container split reverse">
+    <div class="split-text stack stack-lg" style="grid-column:1 / span 5">
+      <div class="chapter-mark"><span class="big-n" aria-hidden="true">02</span><span class="eyebrow">Air clearance</span></div>
+      <h2 id="ot-air" class="d-2xl" data-reveal>Green light to fly.</h2>
+      <div class="prose" data-reveal><p>The Helicus C2C integrates directly with multiple U-Space Service Providers (USSPs) to streamline airspace planning and take-off clearance. Instead of navigating separate systems or manually submitting authorisation requests, operators access everything through a single, unified interface.</p></div>
+      <div class="pipeline" data-reveal><span class="p-node">Flight plan creation</span><span class="p-arrow" aria-hidden="true"></span><span class="p-node">USSP/ADSP approval</span><span class="p-arrow" aria-hidden="true"></span><span class="p-node hl">Take-off clearance</span><span class="p-arrow" aria-hidden="true"></span><span class="p-node">In-flight monitoring &amp; updates</span><span class="p-arrow" aria-hidden="true"></span><span class="p-node">Landing confirmation</span></div>
+    </div>
+    <div class="split-media" style="grid-column:7 / -1"><div class="device" data-reveal><div class="screen"><img src="assets/images/c2c-layout.jpg" width="1920" height="1080" alt="C2C flight planning and clearance screens" loading="lazy" decoding="async" data-fallback="https://helicus.com/wp-content/uploads/2026/04/Afbeeldingen-lay-outs19.png"></div></div></div>
+  </div>
+</section>
+
+<section class="section on-dark" id="ground" aria-labelledby="ot-gr" style="padding-top:0">
+  <div class="container split">
+    <div class="split-text stack stack-lg" style="grid-column:1 / span 5">
+      <div class="chapter-mark"><span class="big-n" aria-hidden="true">03</span><span class="eyebrow">Ground clearance</span></div>
+      <h2 id="ot-gr" class="d-2xl" data-reveal>Full ground control.</h2>
+      <div class="prose" data-reveal><p>For distributed networks and enterprise-scale operations, the platform supports centralised oversight of all ground infrastructure, including Drone Cargo Ports. Operators manage permissions, allocate capacity, track utilisation metrics and keep a complete audit trail of site reservations and clearances.</p></div>
+      <div class="pipeline" data-reveal><span class="p-node">Pre-flight checks</span><span class="p-arrow" aria-hidden="true"></span><span class="p-node">Take-off clearance</span><span class="p-arrow" aria-hidden="true"></span><span class="p-node hl">Landing clearance</span><span class="p-arrow" aria-hidden="true"></span><span class="p-node">Landing confirmation</span><span class="p-arrow" aria-hidden="true"></span><span class="p-node">Post-flight checks</span></div><div class="pipeline-aux"><span>Landing location reservation &amp; scheduling</span><span>Flight report</span></div>
+    </div>
+    <div class="split-media" style="grid-column:7 / -1"><div class="media ar-4x3" data-reveal="mask"><img src="assets/images/c2c-team.jpg" width="2000" height="1335" alt="Helicus operators working in the Command &amp; Control centre" loading="lazy" decoding="async" data-fallback="https://helicus.com/wp-content/uploads/2026/04/DSC_0850-scaled.jpg"></div></div>
+  </div>
+</section>
+<section class="section on-navy cta-band" aria-labelledby="cta-title">
+  <svg class="orbit" viewBox="0 0 600 600" fill="none" aria-hidden="true">
+  <circle cx="300" cy="300" r="299" stroke="rgba(255,255,255,.12)"/>
+  <circle cx="300" cy="300" r="220" stroke="rgba(255,255,255,.1)"/>
+  <circle cx="300" cy="300" r="140" stroke="rgba(255,255,255,.08)"/>
+  <path d="M1 300h598M300 1v598" stroke="rgba(255,255,255,.06)"/>
+  <circle cx="300" cy="1" r="4" fill="#1bb0ce"/>
+  <circle cx="520" cy="300" r="3" fill="#ffffff" fill-opacity=".6"/>
+</svg>
+  <div class="container cta-grid">
+    <div class="stack">
+      <span class="eyebrow" style="color:rgba(255,255,255,.7)">Get started</span>
+      <h2 id="cta-title" class="d-3xl" data-lines>Ready to run your<br>operations on the C2C?</h2>
+      <p class="lead measure" style="color:rgba(255,255,255,.75)">Tell us about your fleet and mission type. We'll show you what the platform can do.</p>
+    </div>
+    <div><a class="btn btn-light" href="contact.html">Contact our team <svg class="arrow" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M3 10h13M11 5l5 5-5 5"/></svg></a></div>
+  </div>
+</section>
+
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="f-claim">
+        <p class="d-xl" style="color:#fff;margin:0">Certified drone logistics, from the ground up.</p>
+        <p>Certified, beyond-visual-line-of-sight (BVLOS) drone flights for hospitals, laboratories, ports and industrial sites.</p>
+        <div style="margin-top:2rem"><a class="btn btn-light" href="contact.html">Talk to our team <svg class="arrow" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M3 10h13M11 5l5 5-5 5"/></svg></a></div>
+      </div>
+      <div class="f-col f-col-1">
+        <h3>Solutions</h3>
+        <ul>
+          <li><a href="drone-cargo-port.html">Drone Cargo Port</a></li>
+          <li><a href="drone-transport.html">Drone transport</a></li>
+          <li><a href="integrated-logistics.html">Integrated logistics</a></li>
+          <li><a href="authorisations.html">Authorisations</a></li>
+          <li><a href="operator-tools.html">Operator tools</a></li>
+        </ul>
+      </div>
+      <div class="f-col">
+        <h3>Company</h3>
+        <ul>
+          <li><a href="about-us.html">About us</a></li>
+          <li><a href="news.html">News</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="https://www.linkedin.com/company/helicus" target="_blank" rel="noopener">LinkedIn ↗</a></li>
+        </ul>
+      </div>
+      <div class="f-col">
+        <h3>Headquarters</h3>
+        <address>Helicus, Command &amp; Control centre<br>The Beacon<br>Sint-Pietersvliet 7<br>2000 Antwerpen, Belgium</address>
+      </div>
+      <div class="f-col">
+        <h3>Helicus BVBA</h3>
+        <address>Pastoor De Conincklaan 32<br>2610 Antwerp, Belgium<br><a href="mailto:info@helicus.com">info@helicus.com</a><br><a href="tel:+32485685222">+32 485 685 222</a></address>
+      </div>
+    </div>
+    <div class="footer-word" aria-hidden="true">HELICUS</div>
+    <div class="footer-bottom">
+      <span>© <span data-year-now>2026</span> Helicus. All rights reserved. · VAT BE0667845691</span>
+      <nav aria-label="Legal"><a href="privacy-notice.html">Privacy notice</a><a href="https://www.linkedin.com/company/helicus" target="_blank" rel="noopener">LinkedIn</a></nav>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
