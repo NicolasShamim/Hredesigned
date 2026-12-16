@@ -14,8 +14,29 @@
      1. Header: transparent over heroes, solid on scroll, hides on scroll down
      --------------------------------------------------------------------- */
   var header = document.querySelector(".site-header");
+
+  // Pages without data attributes (e.g. the WordPress template) detect their
+  // opening section: a full-bleed hero gets a transparent header, a dark page
+  // header gets a dark solid header.
+  if (!document.body.hasAttribute("data-hero")) {
+    var opener = document.querySelector("main .hero, main .media-hero, main .page-hero, main .nf");
+    if (opener && opener.getBoundingClientRect().top + window.scrollY < 120) {
+      var isDark = opener.classList.contains("on-dark");
+      if (isDark || !opener.classList.contains("page-hero")) document.body.setAttribute("data-hero", "");
+      if (isDark) document.body.setAttribute("data-dark-nav", "");
+    }
+  }
   var hasHero = document.body.hasAttribute("data-hero");
   var darkPage = document.body.hasAttribute("data-dark-nav");
+
+  // Mark the current page in the navigation when the markup doesn't (WordPress).
+  if (!document.querySelector('.site-header [aria-current="page"]')) {
+    var here = window.location.pathname.replace(/index\.html$/, "").replace(/\/$/, "") || "/";
+    Array.prototype.forEach.call(document.querySelectorAll(".site-header a[href], .mobile-menu a[href]"), function (a) {
+      var path = new URL(a.getAttribute("href"), window.location.href).pathname.replace(/index\.html$/, "").replace(/\/$/, "") || "/";
+      if (path === here && !a.closest(".brand")) a.setAttribute("aria-current", "page");
+    });
+  }
   var lastY = window.scrollY;
   var ticking = false;
 

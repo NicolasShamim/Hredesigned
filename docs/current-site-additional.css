@@ -1,0 +1,122 @@
+/* =====================================================================
+   Helicus — quick visual upgrade for the CURRENT WordPress site
+   (Phlox Pro theme + Elementor). Paste into:
+   Appearance → Customize → Additional CSS  (the live preview shows the
+   result before you press Publish; delete the block to undo).
+   ===================================================================== */
+
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@300;400;500&display=swap");
+
+:root {
+  --hx-ink: #0a0e1a;      /* near-black for headings and dark sections */
+  --hx-navy: #202c5d;     /* brand navy (existing) */
+  --hx-cyan: #1bb0ce;     /* brand cyan (existing), accents only */
+  --hx-paper: #f3f3f0;    /* warm off-white for alternating sections */
+  --hx-text: #4d5463;     /* body text, softer than black */
+  --hx-muted: #9aa1ad;    /* captions, meta */
+  --hx-line: rgba(10, 14, 26, 0.10); /* hairline borders */
+}
+
+/* 1. Typography: lighter, larger headings and calmer body text */
+body,
+.elementor-widget-text-editor,
+.elementor-widget-text-editor p {
+  font-family: "Inter", system-ui, sans-serif !important;
+  color: var(--hx-text);
+  -webkit-font-smoothing: antialiased;
+}
+.elementor-widget-text-editor,
+.elementor-widget-text-editor p {
+  font-size: 17px !important;
+  line-height: 1.65 !important;
+}
+h1, h2, h3, h4,
+.elementor-heading-title {
+  font-family: "Manrope", "Inter", sans-serif !important;
+  font-weight: 300 !important;
+  letter-spacing: -0.02em !important;
+  line-height: 1.1 !important;
+  color: var(--hx-ink);
+}
+h1, .elementor-widget-heading h1.elementor-heading-title { font-size: clamp(40px, 5vw, 72px) !important; }
+h2, .elementor-widget-heading h2.elementor-heading-title { font-size: clamp(30px, 3.4vw, 48px) !important; }
+h3, .elementor-widget-heading h3.elementor-heading-title { font-size: clamp(22px, 2vw, 28px) !important; font-weight: 400 !important; }
+/* colours you set per heading in Elementor still win over the ink colour above */
+
+/* 2. Menu: smaller, spaced-out labels */
+.aux-menu-label,
+.menu-item > a {
+  font-family: "Inter", sans-serif !important;
+  font-size: 14px !important;
+  font-weight: 500 !important;
+  letter-spacing: 0.01em;
+}
+
+/* 3. Wider content and more breathing room between sections */
+.elementor-section.elementor-section-boxed > .elementor-container,
+.e-con.e-con-boxed > .e-con-inner {
+  max-width: 1240px !important;
+}
+.elementor > .elementor-section,
+.elementor > .e-con {
+  padding-top: clamp(64px, 9vw, 128px);
+  padding-bottom: clamp(64px, 9vw, 128px);
+}
+
+/* 4. Buttons: pill shape, quieter weight, subtle hover */
+.elementor-button,
+.aux-button,
+input[type="submit"],
+button[type="submit"] {
+  border-radius: 999px !important;
+  padding: 14px 28px !important;
+  font-family: "Inter", sans-serif !important;
+  font-size: 15px !important;
+  font-weight: 500 !important;
+  letter-spacing: 0 !important;
+  text-transform: none !important;
+  transition: transform 0.2s ease, background-color 0.2s ease, color 0.2s ease;
+}
+.elementor-button:hover,
+.aux-button:hover { transform: translateY(-1px); }
+
+/* 5. Edges: one consistent radius, hairline borders instead of shadows */
+.elementor-widget-image img { border-radius: 6px; }
+.elementor-widget-icon-box .elementor-widget-container,
+.elementor-widget-image-box .elementor-widget-container,
+.e-con.e-child {
+  border-radius: 14px;
+}
+.elementor-widget-icon-box .elementor-widget-container,
+.elementor-widget-image-box .elementor-widget-container {
+  box-shadow: none !important;
+}
+
+/* 6. Links in text: cyan underline instead of plain colour */
+.elementor-widget-text-editor a {
+  color: var(--hx-navy);
+  text-decoration: underline;
+  text-decoration-color: var(--hx-cyan);
+  text-underline-offset: 3px;
+}
+
+/* 7. Header: slim, frosted when it sticks */
+.aux-sticky .site-header-section,
+.site-header-section.aux-sticky,
+.aux-elementor-header.aux-sticky {
+  background: rgba(255, 255, 255, 0.82) !important;
+  -webkit-backdrop-filter: saturate(160%) blur(14px);
+  backdrop-filter: saturate(160%) blur(14px);
+  border-bottom: 1px solid var(--hx-line);
+  box-shadow: none !important;
+}
+
+/* 8. Footer: dark ink background with muted text */
+.aux-subfooter,
+.aux-site-footer,
+footer.site-footer {
+  background: var(--hx-ink) !important;
+  color: var(--hx-muted) !important;
+}
+.aux-subfooter a,
+.aux-site-footer a { color: #fff !important; }
