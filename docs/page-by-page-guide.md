@@ -27,13 +27,22 @@ Set these in **Elementor → Site Settings**, so every widget picks them up auto
 
 | Role | Font | Weight | Size (desktop → mobile) | Line height | Letter spacing |
 | --- | --- | --- | --- | --- | --- |
-| Page title (H1) | Manrope | 300 (Light) | 110px → 52px | 1.0 | −4% |
-| Section title (H2) | Manrope | 300 | 60px → 36px | 1.05 | −3% |
+| Page title (H1) | Manrope | 300 (Light) | 110px → 52px | 1.0 (em, never px) | −4% (about −4px) |
+| Section title (H2) | Manrope | 300 | 60px → 36px | 1.05 (em, never px) | −3% (about −2px) |
 | Card title (H3) | Manrope | 400 | 24px → 20px | 1.25 | −1.5% |
 | Intro text ("lead") | Manrope | 300 | 24px → 20px | 1.5 | −1% |
-| Body text | Inter | 400 | 17px | 1.65 | 0 |
+| Body text | Inter | 400 | 17px | 1.65 (em, never px) | 0 |
 | Small label ("eyebrow") | Inter | 500, UPPERCASE | 12px | 1.2 | +16% |
 | Buttons and menu | Inter | 500 | 14px | 1 | +2% |
+
+**Safe values for the current site (Phlox: Appearance → Customize → Typography).** The sizes in the table above are for the full redesign layout. On the current pages, which are only 1024px wide, use these instead, and always type line height **without "px"** (choose "em" or leave the unit empty). A line height of "1.2px" makes every line sit on top of the next one.
+
+| Setting | Font | Size desktop / mobile | Weight | Line height | Letter spacing | Colour |
+| --- | --- | --- | --- | --- | --- | --- |
+| Body typography | Inter | 17px / 17px | 400 | 1.65 (em) | 0 | `#4D5463` |
+| Heading H1 | Manrope | 64px / 40px | 300 | 1.05 (em) | −1px | `#0A0E1A` |
+| Heading H2 | Manrope | 44px / 30px | 300 | 1.1 (em) | −0.5px | `#0A0E1A` |
+| Heading H3 | Manrope | 24px / 20px | 400 | 1.25 (em) | 0 | `#0A0E1A` |
 
 Light, large headings are what make the design feel premium. Keep headings short and allow a line break where the preview has one (for example "Follow the / journey.").
 
