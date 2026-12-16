@@ -304,6 +304,17 @@
     el.textContent = String(new Date().getFullYear());
   });
 
+  // Article pages: copy the page link.
+  Array.prototype.forEach.call(document.querySelectorAll("[data-copy-link]"), function (btn) {
+    btn.addEventListener("click", function () {
+      var note = btn.querySelector(".art-copied");
+      var done = function () { if (note) { note.textContent = "Link copied"; setTimeout(function () { note.textContent = ""; }, 2000); } };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(location.href).then(done, function () {});
+      }
+    });
+  });
+
   // Restore state when returning via the back/forward cache.
   window.addEventListener("pageshow", function (e) {
     if (e.persisted && document.body.classList.contains("menu-open") && toggle) setMenu(false);

@@ -1,4 +1,4 @@
-# local_path|source_url|max_width — images used by the site, from helicus.com
+# local_path|source_url|max_width — images used by the site (helicus.com, and the LinkedIn articles for the news pages)
 assets/images/beacon.jpg|https://helicus.com/wp-content/uploads/2026/06/the-beacon.jpg|947
 assets/images/c2c-layout.jpg|https://helicus.com/wp-content/uploads/2026/04/Afbeeldingen-lay-outs19.png|1920
 assets/images/c2c-mockup.jpg|https://helicus.com/wp-content/uploads/2026/05/C2C-mockup-Living-Tomorrow-1536x835.png|1536
@@ -76,3 +76,16 @@ assets/images/team-mikael-lg.jpg|https://helicus.com/wp-content/uploads/2026/04/
 assets/images/team-nicolas.jpg|https://helicus.com/wp-content/uploads/2025/06/Nicolas-Wong-ronde-foto-1024x1024.jpg|900
 assets/images/team-rik.jpg|https://helicus.com/wp-content/uploads/2021/10/DSC_0661-1024x1024.jpg|900
 assets/images/team-sadisha.jpg|https://helicus.com/wp-content/uploads/2024/08/Picture-Sadisha-e1722588061138.jpg|900
+assets/images/articles/news-safir-ready-sju-vip-tours-0.jpg|https://media.licdn.com/dms/image/v2/D4E12AQEJMbreIeMH3Q/article-cover_image-shrink_720_1280/B4EaGcpvQPIEAU-/0/1793629550038?e=2147483647&v=beta&t=Ip3CwiO5zdaqH1uoCBbAyUaLWZr9e06q8nC2UZBfnwc|1800
+assets/images/articles/news-safir-ready-sju-vip-tours-1.jpg|https://media.licdn.com/dms/image/v2/D4E12AQFHYkKXZt6ziw/article-inline_image-shrink_1500_2232/B4EaGcpvRlKUAY-/0/1793629550097?e=2147483647&v=beta&t=Hqjpdl-sjkxC3FXlizQxir0SM_St6gdFnVcNLcSTanc|1600
+assets/images/articles/news-safir-ready-sju-vip-tours-2.jpg|https://media.licdn.com/dms/image/v2/D4E12AQFCciKpgQYgtg/article-inline_image-shrink_1500_2232/B4EaGcpvQzG8Ac-/0/1793629550081?e=2147483647&v=beta&t=b9MobozjM1KRRdmF-7dZxqw6AUFY_Ua6ayMypzB68bQ|1600
+assets/images/articles/news-safir-ready-sju-vip-tours-3.jpg|https://media.licdn.com/dms/image/v2/D4E12AQFFvOA_BYgIrw/article-inline_image-shrink_1500_2232/B4EaGdkDSCHUAQ-/0/1793644836323?e=2147483647&v=beta&t=RDiTUAhIa22B3DtQfYWZ7K-0xnIClSH3_Ft-c8wRzms|1600
+assets/images/articles/news-10-years-of-helicus-0.jpg|https://media.licdn.com/dms/image/v2/D4E12AQHz1W_-OWFV5g/article-inline_image-shrink_1000_1488/B4EaEwj.m_JwAI-/0/1791816100573?e=2147483647&v=beta&t=v5vQRf6pC3Agg-zdNq9R130t_F5MrSO54Uk9-xy_OLs|1800
+assets/images/articles/news-10-years-of-helicus-1.jpg|https://media.licdn.com/dms/image/v2/D4E12AQGoYdS_bVvbRQ/article-inline_image-shrink_1000_1488/B4EaFQ7apYJAAI-/0/1792359115634?e=2147483647&v=beta&t=j1wzQCgnAKonCGVli1vYcc4FD4L5VV0R5gw4hgyZ8qk|1600
+assets/images/articles/news-10-years-of-helicus-2.jpg|https://media.licdn.com/dms/image/v2/D4E12AQFjq9FVYf5B-Q/article-inline_image-shrink_1000_1488/B4EaFQ7iSKH4AI-/0/1792359146924?e=2147483647&v=beta&t=eMa4q2MYTY0hhYSdMD_tW0-McdF3HZfzT-Zc78RqPm0|1600
+assets/images/articles/news-next-generation-engineers-0.jpg|https://media.licdn.com/dms/image/v2/D4E12AQGZ93XUKg3ExQ/article-cover_image-shrink_600_2000/B4EZ8STF1xHAAM-/0/1782718423161?e=2147483647&v=beta&t=sbKEF2puq-uJwp08l3oJ-aLclZqqEENbYcR-W7phnjA|1800
+assets/images/articles/news-next-generation-engineers-1.jpg|https://media.licdn.com/dms/image/v2/D4E12AQHu8m3rb59X-w/article-inline_image-shrink_1500_2232/B4EZ8Ss8ltKAAQ-/0/1782725200524?e=2147483647&v=beta&t=Gxman-UdOyS1mM5G73MWvEUbnDoQE72Zk4UsiHNduIo|1600
+assets/images/articles/news-next-generation-engineers-2.jpg|https://media.licdn.com/dms/image/v2/D4E12AQHDsaLyOC1UcQ/article-inline_image-shrink_1000_1488/B4EZ8StWS.H8AI-/0/1782725305765?e=2147483647&v=beta&t=a0gJLVsDNBo1D3D5goBxU0gIDSWUo8JSXZuINYaP0y4|1600
+assets/images/articles/news-next-generation-engineers-3.jpg|https://media.licdn.com/dms/image/v2/D4E12AQHyIyMKUPbawQ/article-inline_image-shrink_1500_2232/B4EZ8St9wqHAAU-/0/1782725467540?e=2147483647&v=beta&t=ee6LAMF5Y7GO83iDVJM5K2bKFy9HTpmI0O9hJqp8g48|1600
+assets/images/articles/news-airial-dorai-ghx25-0.jpg|https://media.licdn.com/dms/image/v2/D4E12AQH-Ju_wLYXdSw/article-cover_image-shrink_720_1280/B4EaE3Qn.2LAAQ-/0/1791928467728?e=2147483647&v=beta&t=yubV9QXxun-3r4Y_TWF7Q1gwPCe7PdGYh1t5o_ZE_dc|1800
+assets/images/articles/news-airial-dorai-ghx25-1.jpg|https://media.licdn.com/dms/image/v2/D4E12AQHh0hgOpNu-1g/article-inline_image-shrink_1500_2232/B4EaE5KePxHIAQ-/0/1791960409311?e=2147483647&v=beta&t=_PgIfqTo3YG08knZjuHhr9UbaOBKzIE5F4J13tlQKRc|1600

@@ -57,6 +57,10 @@ To fetch images locally: `bash tools/fetch-images.sh` (needs `curl`, optionally 
 - **Cloudflare Pages (helicus.com):** see [docs/cloudflare-setup.md](docs/cloudflare-setup.md). The repo already contains
   `_redirects` (old WordPress URLs → new pages), `_headers`, `sitemap.xml` and `robots.txt` for it.
 
+## News articles (proposal)
+
+The four latest news items have their own article pages on the site (`news-*.html`), written from the Helicus LinkedIn articles. News cards for these four now open the article instead of LinkedIn. Every page ends with a "Follow us on LinkedIn" band and the new footer.
+
 ## Applying the design to the current WordPress site
 
 - [`docs/page-by-page-guide.md`](docs/page-by-page-guide.md): how to rebuild each page by hand in Elementor (structure, fonts, sizes, colours, spacing), starting with News.
