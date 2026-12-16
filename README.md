@@ -57,10 +57,10 @@ To fetch images locally: `bash tools/fetch-images.sh` (needs `curl`, optionally 
 - **Cloudflare Pages (helicus.com):** see [docs/cloudflare-setup.md](docs/cloudflare-setup.md). The repo already contains
   `_redirects` (old WordPress URLs → new pages), `_headers`, `sitemap.xml` and `robots.txt` for it.
 
-## WordPress and quick wins
+## Applying the design to the current WordPress site
 
-- [`docs/wordpress-guide.md`](docs/wordpress-guide.md): step-by-step guide to put this redesign on the existing WordPress site, using the plugin in [`wordpress/helicus-redesign.zip`](wordpress/helicus-redesign.zip) and the per-page content in [`wordpress/page-content/`](wordpress/page-content).
-- [`docs/quick-wins-current-site.md`](docs/quick-wins-current-site.md): colour codes, typography, spacing and edges to make the current site look more elevated, with paste-ready CSS in [`docs/current-site-additional.css`](docs/current-site-additional.css).
+- [`docs/page-by-page-guide.md`](docs/page-by-page-guide.md): how to rebuild each page by hand in Elementor (structure, fonts, sizes, colours, spacing), starting with News.
+- [`docs/quick-wins-current-site.md`](docs/quick-wins-current-site.md): quick colour, typography, spacing and edge changes for the current site, with optional CSS in [`docs/current-site-additional.css`](docs/current-site-additional.css).
 
 ## Design notes
 
