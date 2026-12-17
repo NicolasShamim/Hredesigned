@@ -121,41 +121,31 @@
     <div class="section-head">
       <div class="label"><span class="eyebrow" data-reveal><span class="idx">02</span> Our solutions</span></div>
       <div class="title stack stack-lg">
-        <h2 id="intro-title" class="statement" data-reveal>We operate certified drone flights for hospitals, laboratories, ports and industrial sites. <em>Carrying medical samples, blood products, medicines and industrial cargo faster than any ground alternative.</em></h2>
+        <h2 id="intro-title" class="statement" data-reveal>At our core, we fly: certified drone flights for hospitals, laboratories, ports and industrial sites. <em>Around those flights sit three more pillars. Every client picks only what they need.</em></h2>
         <div data-reveal><a class="link-arrow" href="about-us.html">About Helicus <svg class="arrow" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M3 10h13M11 5l5 5-5 5"/></svg></a></div>
       </div>
     </div>
-    <figure class="roof-lab" data-reveal>
-      <svg viewBox="0 0 1200 380" role="img" aria-labelledby="rl-t">
-        <title id="rl-t">From roof to lab: cargo leaves a Drone Cargo Port on one building, flies BVLOS to a Drone Cargo Port on another, and continues by pneumatic tube to the lab.</title>
-        <g class="rl-ground"><line x1="0" y1="340" x2="1200" y2="340"/></g>
-        <!-- origin building -->
-        <g class="rl-bld">
-          <rect x="70" y="190" width="230" height="150" rx="4"/>
-          <path d="M175 222h20M185 212v20" class="rl-cross"/>
-          <g class="rl-win"><rect x="98" y="250" width="34" height="22"/><rect x="152" y="250" width="34" height="22"/><rect x="206" y="250" width="34" height="22"/><rect x="98" y="292" width="34" height="22"/><rect x="152" y="292" width="34" height="22"/><rect x="206" y="292" width="34" height="22"/></g>
-        </g>
-        <g class="rl-dcp"><rect x="140" y="148" width="90" height="42" rx="3"/><line x1="128" y1="148" x2="242" y2="148"/></g>
-        <!-- destination building -->
-        <g class="rl-bld">
-          <rect x="880" y="170" width="260" height="170" rx="4"/>
-          <g class="rl-win"><rect x="910" y="200" width="34" height="22"/><rect x="964" y="200" width="34" height="22"/><rect x="910" y="242" width="34" height="22"/><rect x="964" y="242" width="34" height="22"/><rect x="910" y="284" width="34" height="22"/><rect x="964" y="284" width="34" height="22"/></g>
-        </g>
-        <g class="rl-dcp"><rect x="1040" y="128" width="80" height="42" rx="3"/><line x1="1028" y1="128" x2="1132" y2="128"/></g>
-        <!-- pneumatic tube to the lab room -->
-        <path class="rl-tube" d="M1080 170V300H1040"/>
-        <g class="rl-lab"><rect x="1018" y="282" width="40" height="40" rx="3"/><path d="M1032 292v9l-6 12h24l-6-12v-9"/></g>
-        <!-- flight path -->
-        <path id="rl-path" class="rl-route" d="M185 140C340 50 850 30 1080 120"/>
-        <g class="rl-drone">
-          <g transform="scale(1.5) translate(-22 -16)"><rect x="12" y="8" width="20" height="10" rx="3"/><line x1="0" y1="6" x2="44" y2="6"/><line x1="22" y1="18" x2="22" y2="24"/><rect x="17" y="24" width="10" height="8" rx="1.5" class="rl-box"/></g>
-          <animateMotion dur="7s" repeatCount="indefinite" keyPoints="0;1;1" keyTimes="0;.8;1" calcMode="linear"><mpath href="#rl-path"/></animateMotion>
-        </g>
-        <!-- labels -->
-        <g class="rl-k"><text x="185" y="370" text-anchor="middle">Ground · DCP</text><text x="630" y="22" text-anchor="middle">Air · certified BVLOS flight</text><text x="1080" y="370" text-anchor="middle">Building · tube to the lab</text></g>
-      </svg>
-    </figure>
-    <ol class="flow" role="list" style="margin-top:clamp(2rem,1rem + 2vw,3.5rem)"><li class="flow-step" style="--i:0"><span class="k">Ground</span><h4>Cargo arrives at the DCP</h4></li><li class="flow-step" style="--i:1"><span class="k">Ground</span><h4>Stored until dispatch</h4></li><li class="flow-step is-key" style="--i:2"><span class="k">Air</span><h4>Certified BVLOS flight</h4></li><li class="flow-step" style="--i:3"><span class="k">Ground</span><h4>Received by the destination DCP</h4></li><li class="flow-step" style="--i:4"><span class="k">Building</span><h4>Pneumatic tube to the designated room</h4></li></ol>
+    <div class="pillars" data-reveal>
+      <div class="p-corner"><span class="p-k">Four pillars</span></div>
+      <a class="p-card is-core" href="drone-transport.html"><span class="p-n">01 · Core</span><strong>Drone flights</strong><span class="p-d">Certified BVLOS transport, from A to B.</span></a>
+      <a class="p-card" href="drone-cargo-port.html"><span class="p-n">02</span><strong>Drone Cargo Port</strong><span class="p-d">Automated loading, storage and tube link.</span></a>
+      <a class="p-card" href="authorisations.html"><span class="p-n">03</span><strong>Authorisations</strong><span class="p-d">Fly under the Helicus LUC framework.</span></a>
+      <a class="p-card" href="operator-tools.html"><span class="p-n">04</span><strong>Operator tools</strong><span class="p-d">The C2C to plan and monitor a fleet.</span></a>
+
+      <div class="p-fit-h"><span class="p-k">Find what fits you</span></div>
+
+      <div class="p-who">Hospitals &amp; laboratories</div>
+      <span class="p-cell on" data-p="Drone flights"></span><span class="p-cell on" data-p="Drone Cargo Port"></span><span class="p-cell"></span><span class="p-cell"></span>
+
+      <div class="p-who">Ports, petrochemical &amp; industry</div>
+      <span class="p-cell on" data-p="Drone flights"></span><span class="p-cell"></span><span class="p-cell"></span><span class="p-cell"></span>
+
+      <div class="p-who">Operators seeking authorisation</div>
+      <span class="p-cell"></span><span class="p-cell"></span><span class="p-cell on" data-p="Authorisations"></span><span class="p-cell"></span>
+
+      <div class="p-who">Fleet operators</div>
+      <span class="p-cell"></span><span class="p-cell"></span><span class="p-cell"></span><span class="p-cell on" data-p="Operator tools"></span>
+    </div>
   </div>
 </section>
 
