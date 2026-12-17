@@ -967,3 +967,23 @@ dialog.bio[open] { animation: dlg-in .6s var(--ease-out); }
   .site-header, .mobile-menu, .scroll-cue, .li-band, .f-top { display: none !important; }
   .js [data-reveal], .js [data-reveal="mask"] > img { opacity: 1 !important; transform: none !important; clip-path: none !important; }
 }
+
+/* Homepage intro: from roof to lab illustration */
+.roof-lab { margin: 0; }
+.roof-lab svg { display: block; width: 100%; height: auto; overflow: visible; }
+.roof-lab .rl-ground line { stroke: var(--line-light); stroke-width: 1.5; }
+.roof-lab .rl-bld rect, .roof-lab .rl-dcp rect { fill: none; stroke: var(--navy); stroke-width: 1.5; }
+.roof-lab .rl-bld .rl-win rect { stroke: rgba(32,44,93,.35); stroke-width: 1.2; }
+.roof-lab .rl-cross { stroke: var(--cyan); stroke-width: 3; stroke-linecap: round; }
+.roof-lab .rl-dcp rect { fill: var(--navy); }
+.roof-lab .rl-dcp line { stroke: var(--navy); stroke-width: 3; stroke-linecap: round; }
+.roof-lab .rl-route { fill: none; stroke: var(--navy); stroke-width: 1.5; stroke-dasharray: 2 9; stroke-linecap: round; opacity: .55; }
+.roof-lab .rl-tube { fill: none; stroke: var(--cyan); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 10 8; animation: rl-flow 1.6s linear infinite; }
+.roof-lab .rl-lab rect { fill: var(--cyan-soft); stroke: var(--cyan); stroke-width: 1.5; }
+.roof-lab .rl-lab path { fill: none; stroke: var(--navy); stroke-width: 1.5; stroke-linejoin: round; }
+.roof-lab .rl-drone rect, .roof-lab .rl-drone line { fill: var(--navy); stroke: var(--navy); stroke-width: 2; stroke-linecap: round; }
+.roof-lab .rl-drone .rl-box { fill: #f2c200; stroke: none; }
+.roof-lab .rl-k text { font-family: var(--font-body, inherit); font-size: 13px; letter-spacing: .14em; text-transform: uppercase; fill: var(--graphite, #5b6270); }
+@keyframes rl-flow { to { stroke-dashoffset: -36; } }
+@media (prefers-reduced-motion: reduce) { .roof-lab .rl-tube { animation: none; } .roof-lab animateMotion { display: none; } }
+@media (max-width: 640px) { .roof-lab .rl-k text { font-size: 22px; letter-spacing: .08em; } .roof-lab .rl-k text:nth-child(2) { display: none; } }
